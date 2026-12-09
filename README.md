@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/Dharaheshh/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0038-count-and-say](https://github.com/Dharaheshh/Leetcode/tree/master/0038-count-and-say) |
 | [0049-group-anagrams](https://github.com/Dharaheshh/Leetcode/tree/master/0049-group-anagrams) |
+| [0058-length-of-last-word](https://github.com/Dharaheshh/Leetcode/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/Dharaheshh/Leetcode/tree/master/0065-valid-number) |
 | [0079-word-search](https://github.com/Dharaheshh/Leetcode/tree/master/0079-word-search) |
 | [0139-word-break](https://github.com/Dharaheshh/Leetcode/tree/master/0139-word-break) |
